@@ -1,6 +1,6 @@
 # Homework Assignment 7
 
-![Assignment 7](https://github.com/PGE392K/assignment7-solution/workflows/.github/workflows/main.yml/badge.svg)
+![Assignment 7](https://github.com/PGE392K/assignment7/workflows/.github/workflows/main.yml/badge.svg)
 
 ## Instructions
 
